@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article."
+title: "BeltFold: code, trained networks, stop frames with hand-drawn outlines and per-egg records"
+type: software
+version: "1.0.1"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: Nakaguchi
+    given-names: Victor Massaki
+    affiliation: "University of Tsukuba"
+    orcid: "https://orcid.org/0000-0002-7450-5795"
+  - family-names: Ahamed
+    given-names: Tofael
+    affiliation: "University of Tsukuba"
+keywords:
+  - motion deblurring
+  - egg grading
+  - low-cost camera
+  - instance segmentation
+  - smart poultry farming
+  - conveyor
+  - real-time inference
+preferred-citation:
+  type: article
+  title: "BeltFold: A New Conveyor Motion Deblurring Method for Improving Real-Time Deep Learning-based Egg Grading Systems"
+  authors:
+    - family-names: Nakaguchi
+      given-names: Victor Massaki
+    - family-names: Ahamed
+      given-names: Tofael
+  journal: AgriEngineering
+  status: submitted

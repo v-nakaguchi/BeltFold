@@ -1,0 +1,12 @@
+BeltFold: code, trained networks, stop frames with hand-drawn outlines and per-egg records
+
+Copyright (c) 2026 Victor Massaki Nakaguchi and Tofael Ahamed, University of Tsukuba
+
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
+To view a copy of this license, visit https://creativecommons.org/licenses/by-nc/4.0/
+
+You may copy, redistribute and adapt the material for non-commercial purposes, provided that you give
+appropriate credit, provide a link to the license and indicate if changes were made.
+For a commercial use, please contact the corresponding author of the article.
+
+The material is provided as it is, without warranty of any kind.

@@ -1,0 +1,9 @@
+torch>=2.4          # 2.3 is enough for training; ONNX export needs 2.4. Install the CUDA build that matches your GPU.
+numpy
+opencv-python
+scikit-image>=0.19  # metrics and experiments only
+onnx                # export only
+onnxruntime         # export check only
+matplotlib          # optional: spectrum plot in tools/profile_blur.py
+scipy               # analysis/ only
+pytest              # tests only
