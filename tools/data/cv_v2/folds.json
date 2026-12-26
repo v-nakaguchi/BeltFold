@@ -1,0 +1,182 @@
+{
+ "frames": [
+  "tools\\data\\sharp_clean",
+  "tools\\data\\sharp_test"
+ ],
+ "masks": [
+  "tools\\data\\sharp_masks_clean",
+  "tools\\data\\sharp_masks_test"
+ ],
+ "belt_axis": "y",
+ "object_size": 150.0,
+ "train_only": [
+  "video_grade_cima_20min_0016560.png"
+ ],
+ "track_exclude": [
+  15
+ ],
+ "folds": [
+  {
+   "fold": 1,
+   "test": [
+    "video_grade_cima_20min_0000015.png",
+    "video_grade_cima_20min_0005115.png"
+   ],
+   "test_stops": [
+    15,
+    5115
+   ],
+   "track_stops": [
+    5115
+   ],
+   "train": [
+    "video_grade_cima_20min_0011565.png",
+    "video_grade_cima_20min_0012930.png",
+    "video_grade_cima_20min_0016560.png",
+    "video_grade_cima_20min_0022635.png",
+    "video_grade_cima_20min_0026190.png",
+    "video_grade_cima_20min_0034110.png",
+    "video_grade_cima_20min_0041490.png"
+   ],
+   "outlined": [
+    "video_grade_cima_20min_0000015.png",
+    "video_grade_cima_20min_0005115.png"
+   ]
+  },
+  {
+   "fold": 2,
+   "test": [
+    "video_grade_cima_20min_0011565.png",
+    "video_grade_cima_20min_0012930.png"
+   ],
+   "test_stops": [
+    11565,
+    12930
+   ],
+   "track_stops": [
+    11565,
+    12930
+   ],
+   "train": [
+    "video_grade_cima_20min_0000015.png",
+    "video_grade_cima_20min_0005115.png",
+    "video_grade_cima_20min_0016560.png",
+    "video_grade_cima_20min_0022635.png",
+    "video_grade_cima_20min_0026190.png",
+    "video_grade_cima_20min_0034110.png",
+    "video_grade_cima_20min_0041490.png"
+   ],
+   "outlined": [
+    "video_grade_cima_20min_0011565.png",
+    "video_grade_cima_20min_0012930.png"
+   ]
+  },
+  {
+   "fold": 3,
+   "test": [
+    "video_grade_cima_20min_0022635.png",
+    "video_grade_cima_20min_0026190.png"
+   ],
+   "test_stops": [
+    22635,
+    26190
+   ],
+   "track_stops": [
+    22635,
+    26190
+   ],
+   "train": [
+    "video_grade_cima_20min_0000015.png",
+    "video_grade_cima_20min_0005115.png",
+    "video_grade_cima_20min_0011565.png",
+    "video_grade_cima_20min_0012930.png",
+    "video_grade_cima_20min_0016560.png",
+    "video_grade_cima_20min_0034110.png",
+    "video_grade_cima_20min_0041490.png"
+   ],
+   "outlined": [
+    "video_grade_cima_20min_0022635.png",
+    "video_grade_cima_20min_0026190.png"
+   ]
+  },
+  {
+   "fold": 4,
+   "test": [
+    "video_grade_cima_20min_0034110.png"
+   ],
+   "test_stops": [
+    34110
+   ],
+   "track_stops": [
+    34110
+   ],
+   "train": [
+    "video_grade_cima_20min_0000015.png",
+    "video_grade_cima_20min_0005115.png",
+    "video_grade_cima_20min_0011565.png",
+    "video_grade_cima_20min_0012930.png",
+    "video_grade_cima_20min_0016560.png",
+    "video_grade_cima_20min_0022635.png",
+    "video_grade_cima_20min_0026190.png",
+    "video_grade_cima_20min_0041490.png"
+   ],
+   "outlined": [
+    "video_grade_cima_20min_0034110.png"
+   ]
+  },
+  {
+   "fold": 5,
+   "test": [
+    "video_grade_cima_20min_0041490.png"
+   ],
+   "test_stops": [
+    41490
+   ],
+   "track_stops": [
+    41490
+   ],
+   "train": [
+    "video_grade_cima_20min_0000015.png",
+    "video_grade_cima_20min_0005115.png",
+    "video_grade_cima_20min_0011565.png",
+    "video_grade_cima_20min_0012930.png",
+    "video_grade_cima_20min_0016560.png",
+    "video_grade_cima_20min_0022635.png",
+    "video_grade_cima_20min_0026190.png",
+    "video_grade_cima_20min_0034110.png"
+   ],
+   "outlined": [
+    "video_grade_cima_20min_0041490.png"
+   ]
+  }
+ ],
+ "checked": true,
+ "min_consistent": 12,
+ "most_consistent_pair_per_fold": [
+  {
+   "matches": 3,
+   "train": "video_grade_cima_20min_0011565.png",
+   "test": "video_grade_cima_20min_0005115.png"
+  },
+  {
+   "matches": 2,
+   "train": "video_grade_cima_20min_0041490.png",
+   "test": "video_grade_cima_20min_0012930.png"
+  },
+  {
+   "matches": 4,
+   "train": "video_grade_cima_20min_0034110.png",
+   "test": "video_grade_cima_20min_0022635.png"
+  },
+  {
+   "matches": 2,
+   "train": "video_grade_cima_20min_0041490.png",
+   "test": "video_grade_cima_20min_0034110.png"
+  },
+  {
+   "matches": 2,
+   "train": "video_grade_cima_20min_0034110.png",
+   "test": "video_grade_cima_20min_0041490.png"
+  }
+ ]
+}
