@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# training and test sets of each fold, written by tools/cv_stops.py
+tools/data/cv_v2/fold*/
+tools/data/cv_v3/fold*/
+
+# per-egg records: distributed as BeltFold_records.zip with the release
+experiments/
